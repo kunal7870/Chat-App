@@ -8,7 +8,7 @@ export default defineConfig({
     port : 3001,
     proxy: {
       "/api":{
-        target:"https://chat-app-backend-zldy.onrender.com",
+        target:"http://localhost:3000", //backend url
         changeOrigin: true,
       },
     },

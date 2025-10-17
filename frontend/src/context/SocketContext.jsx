@@ -15,7 +15,7 @@ export const SocketProvider = ({ children }) => {
 
     useEffect(() => {
         if (authUser) {
-            const socket = io("https://chat-app-backend-zldy.onrender.com",{
+            const socket = io("http://localhost:3000",{
                 query:{
                 userId: authUser.useri._id
             }
